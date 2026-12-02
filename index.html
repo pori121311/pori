@@ -1,237 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pori Moni Viral Video - Watch Now</title>
-    <style>
-        /* Basic Reset */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f4f4f1">
+<title>Arohi Keya</title>
+<style>
+:root{--blue:#1c8adb;--text:#000;--sub:#8a8d90}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100%}
+body{font-family:Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--text);
+  background:
+    radial-gradient(circle at 12% 18%,rgba(255,255,255,.10) 0 14px,transparent 15px),
+    radial-gradient(circle at 78% 42%,rgba(255,255,255,.10) 0 20px,transparent 21px),
+    radial-gradient(circle at 30% 78%,rgba(255,255,255,.10) 0 16px,transparent 17px),
+    radial-gradient(circle at 88% 88%,rgba(255,255,255,.10) 0 22px,transparent 23px),
+    linear-gradient(170deg,#6fae8a 0%,#9dc686 45%,#d4dc86 100%);
+  background-attachment:fixed}
 
-        body {
-            background-color: #f9f9f9;
-            color: #333;
-        }
-
-        /* Header Section */
-        .header {
-            background-color: #333;
-            color: white;
-            padding: 15px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .header h1 {
-            font-size: 24px;
-            font-weight: normal;
-        }
-
-        .menu-icon {
-            font-size: 24px;
-            cursor: pointer;
-        }
-
-        /* Search Bar Section */
-        .search-container {
-            background-color: #333;
-            padding: 0 20px 15px 20px;
-        }
-
-        .search-box {
-            display: flex;
-            background-color: white;
-            border-radius: 4px;
-            overflow: hidden;
-        }
-
-        .search-box input {
-            border: none;
-            padding: 10px 15px;
-            width: 100%;
-            outline: none;
-            font-size: 16px;
-            color: #555;
-        }
-
-        .search-box button {
-            background-color: white;
-            border: none;
-            padding: 10px 15px;
-            cursor: pointer;
-            font-size: 18px;
-            color: #333;
-        }
-
-        /* 🟢 Ad Section (Top) */
-        .ad-container {
-            background-color: #e9ecef;
-            text-align: center;
-            padding: 15px;
-            margin: 15px;
-            border: 1px dashed #bbb;
-            border-radius: 8px;
-            color: #666;
-            font-size: 14px;
-        }
-
-        /* Main Content Section */
-        .main-content {
-            background-color: white;
-            padding: 20px;
-            margin: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-        }
-
-        .article-title {
-            font-size: 22px;
-            font-weight: bold;
-            line-height: 1.4;
-            margin-bottom: 20px;
-            color: #222;
-        }
-
-        /* Image/Video Thumbnail Link */
-        .media-container {
-            position: relative;
-            width: 100%;
-            border-radius: 8px;
-            overflow: hidden;
-            margin-bottom: 20px;
-            display: block;
-        }
-
-        .media-container img {
-            width: 100%;
-            display: block;
-            height: auto;
-        }
-
-        /* Play Button Overlay */
-        .play-overlay {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background-color: rgba(0, 0, 0, 0.6); 
-            border-radius: 50%;
-            width: 60px;
-            height: 60px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            pointer-events: none;
-        }
-
-        .play-overlay::after {
-            content: '';
-            display: block;
-            width: 0;
-            height: 0;
-            border-top: 12px solid transparent;
-            border-bottom: 12px solid transparent;
-            border-left: 20px solid white;
-            margin-left: 5px;
-        }
-
-        /* Buttons */
-        .btn-group {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-bottom: 20px;
-        }
-
-        .btn {
-            display: block;
-            text-align: center;
-            padding: 12px;
-            font-size: 18px;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: bold;
-            transition: background 0.3s;
-            color: white;
-        }
-
-        .btn-download {
-            background-color: #007bff;
-        }
-
-        .btn-download:hover {
-            background-color: #0056b3;
-        }
-
-        .btn-watch {
-            background-color: #007bff;
-        }
-
-        .btn-watch:hover {
-            background-color: #0056b3;
-        }
-
-        /* Snippet Text */
-        .snippet {
-            font-size: 15px;
-            color: #555;
-            line-height: 1.5;
-        }
-    </style>
+/* card */
+.card{background:#fff;border-radius:22px;margin:15px;padding:30px 18px 24px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.avatar{width:104px;height:104px;border-radius:50%;overflow:hidden;margin:0 auto;background:#5cb8e6;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:500;color:#fff;cursor:pointer}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.name{font-size:26px;font-weight:700;margin-top:20px;word-break:break-word}
+.user{font-size:17px;color:var(--sub);margin-top:6px}
+.bio{font-size:18px;line-height:1.55;margin-top:14px;word-break:break-word}
+.send{display:inline-block;margin-top:26px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:.3px;text-transform:uppercase;padding:13px 40px;border-radius:26px;transition:opacity .15s}
+.send:active{opacity:.8}
+.note{color:var(--sub);font-size:16px;line-height:1.35;margin-top:20px}
+.note b{color:#7d8083}
+</style>
 </head>
 <body>
 
-    <!-- Header -->
-    <div class="header">
-        <h1>blog govirallink</h1>
-        <div class="menu-icon">&#9776;</div>
-    </div>
+<div class="card">
+  <div class="avatar" id="avatar"></div>
+  <div class="name" id="name"></div>
+  <div class="user" id="user"></div>
+  <div class="bio" id="bio"></div>
+  <a class="send" id="send" href="chat.html">Send Message</a>
+  <div class="note">If you have an account, you can contact <b id="name2"></b> right away.</div>
+</div>
 
-    <!-- Search Bar -->
-    <div class="search-container">
-        <div class="search-box">
-            <input type="text" placeholder="Search now...">
-            <button type="submit">&#128269;</button>
-        </div>
-    </div>
+<script>
+/* ====== Eikhane profile er info change korte parba (profile.html er sathe same) ====== */
+const PROFILE = {
+  name: "Arohi Keya",
+  username: "@arohi_keya",
+  bio: "Mobile: +880 1874467640",
+  photos: [
+    "https://i.ibb.co/ZDM3CDN/IMG-1f446fc5-66f2-4760-a8cf-e7e9b7db3743.jpg",
+    "https://i.ibb.co.com/ZDM3CDN/IMG-1f446fc5-66f2-4760-a8cf-e7e9b7db3743.jpg"
+  ]
+};
+const CHAT_PAGE = "chat.html", PROFILE_PAGE = "profile.html";
 
-    <!-- 🟢 Ad Space Top (এখানে আপনার বিজ্ঞাপনের কোড বসান) -->
-    <div class="ad-container">
-        Advertisement Space (Add your Ad Code Here)
-    </div>
+const $ = id => document.getElementById(id);
+const UID = new URLSearchParams(location.search).get("uid") || "";
+const withUid = page => page + (UID ? "?uid=" + encodeURIComponent(UID) : "");
 
-    <!-- Main Content Area -->
-    <div class="main-content">
-        
-        <h2 class="article-title">Pori Moni Viral Video: Watch The Full Video Now! Viral Buzz 2026</h2>
-        
-        <!-- Thumbnail Image with Play Button (Clickable Link) -->
-        <a href="https://asiafilm.org/4/9834f0ac4651f2fc3e567d93f84e7b31" target="_blank" rel="noopener noreferrer" class="media-container">
-            
-            <!-- 🟢 আপনার দেওয়া ছবির লিঙ্কটি এখানে বসানো হয়েছে -->
-            <img src="https://i.ibb.co.com/h1MLtQcg/IMG-20261028-235831.jpg" alt="Pori Moni Viral Video">
-            
-            <div class="play-overlay"></div>
-        </a>
+document.title = PROFILE.name;
+$("name").textContent = PROFILE.name;
+$("name2").textContent = PROFILE.name;
+$("user").textContent = PROFILE.username;
+$("bio").textContent = PROFILE.bio;
 
-        <!-- Buttons with your link -->
-        <div class="btn-group">
-            <a href="https://asiafilm.org/4/9834f0ac4651f2fc3e567d93f84e7b31" target="_blank" rel="noopener noreferrer" class="btn btn-download">Download Video</a>
-            <a href="https://asiafilm.org/4/9834f0ac4651f2fc3e567d93f84e7b31" target="_blank" rel="noopener noreferrer" class="btn btn-watch">Watch Video</a>
-        </div>
+/* Send Message -> chat.html */
+$("send").href = withUid(CHAT_PAGE);
+$("avatar").onclick = () => location.href = withUid(PROFILE_PAGE);
 
-        <!-- Text Snippet -->
-        <p class="snippet">
-            Pori Moni Viral Video: Why the Trending Topic Is Creating Buzz Across Social Media in 2026. Watch and download the full video now.
-        </p>
+/* photo (ekta fail korle porerta, shesh e prothom okkhor) */
+const av = $("avatar");
+function loadPhoto(i) {
+  if (i >= PROFILE.photos.length) { av.textContent = PROFILE.name.trim()[0].toUpperCase(); return; }
+  const img = new Image();
+  img.alt = PROFILE.name;
+  img.referrerPolicy = "no-referrer";
+  img.onerror = () => { img.remove(); loadPhoto(i + 1); };
+  img.src = PROFILE.photos[i];
+  av.appendChild(img);
+}
+loadPhoto(0);
+</script>
 
-    </div>
-
+<script src="topbar.js"></script>  
 </body>
 </html>
